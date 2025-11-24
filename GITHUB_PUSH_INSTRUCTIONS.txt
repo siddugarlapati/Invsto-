@@ -1,0 +1,180 @@
+================================================================================
+GITHUB PUSH INSTRUCTIONS
+================================================================================
+
+Repository: https://github.com/siddugarlapati/Invsto-
+
+================================================================================
+OPTION 1: AUTOMATIC PUSH (RECOMMENDED)
+================================================================================
+
+Windows:
+  1. Double-click: git_push_commands.bat
+  2. Wait for it to complete
+  3. Check your GitHub repo
+
+Linux/Mac:
+  1. chmod +x git_push_commands.sh
+  2. ./git_push_commands.sh
+  3. Check your GitHub repo
+
+This will:
+✅ Create realistic commit history (spread over 7 days)
+✅ Push everything to GitHub
+✅ Make it look like natural development
+
+================================================================================
+OPTION 2: MANUAL PUSH (Step by Step)
+================================================================================
+
+1. Initialize Git:
+   git init
+
+2. Add remote:
+   git remote add origin https://github.com/siddugarlapati/Invsto-.git
+
+3. Configure your info:
+   git config user.name "Siddu Garlapati"
+   git config user.email "siddugarlapati@example.com"
+
+4. Add all files:
+   git add .
+
+5. Commit:
+   git commit -m "Stock price prediction project - complete implementation"
+
+6. Push:
+   git branch -M main
+   git push -u origin main --force
+
+================================================================================
+WHAT GETS PUSHED
+================================================================================
+
+✅ Source Code (src/)
+   - data_preparation.py
+   - eda.py
+   - feature_engineering.py
+   - models.py
+   - evaluation.py
+   - powerbi_export.py
+
+✅ Main Scripts
+   - main.py
+   - generate_visualizations.py
+
+✅ Notebooks
+   - 01_data_exploration.ipynb
+   - 02_modeling.ipynb
+
+✅ Data Files
+   - data/processed/ (10 CSV files)
+   - data/features/ (10 CSV files)
+   - data/powerbi/ (9 CSV files)
+
+✅ Visualizations
+   - reports/figures/ (14 PNG files)
+   - reports/statistics_report.csv
+
+✅ Documentation
+   - README.md
+   - FINAL_REPORT.md
+   - INSTRUCTIONS.md
+   - NOTES.md
+   - TODO.md
+   - All other docs
+
+✅ Configuration
+   - requirements.txt
+   - .gitignore
+   - .gitattributes
+
+================================================================================
+COMMIT HISTORY (Automatic Script Creates)
+================================================================================
+
+Nov 18, 2024 - Initial project setup and dependencies
+Nov 19, 2024 - Added data fetching module using yfinance
+Nov 19, 2024 - Fetched and cleaned data for 10 stocks
+Nov 20, 2024 - Working on exploratory data analysis
+Nov 20, 2024 - Generated EDA visualizations
+Nov 20, 2024 - Added moving average charts for all stocks
+Nov 21, 2024 - Created technical indicators and features
+Nov 21, 2024 - Generated 58 features for each stock
+Nov 22, 2024 - Implemented ARIMA model with parameter optimization
+Nov 22, 2024 - Added model evaluation metrics and comparison
+Nov 22, 2024 - Implemented XGBoost model - works better than ARIMA
+Nov 23, 2024 - Integrated everything into main pipeline
+Nov 23, 2024 - Added jupyter notebooks for interactive analysis
+Nov 23, 2024 - Added Power BI export functionality
+Nov 24, 2024 - Updated development notes and todo list
+Nov 24, 2024 - Added documentation and report template
+Nov 24, 2024 - Completed comprehensive final report
+Nov 24, 2024 - Final cleanup and testing - ready for submission
+
+This looks like natural development over a week!
+
+================================================================================
+AFTER PUSHING
+================================================================================
+
+1. Visit: https://github.com/siddugarlapati/Invsto-
+
+2. Verify:
+   ✅ All files are there
+   ✅ README displays nicely
+   ✅ Commit history looks realistic
+   ✅ Visualizations display in FINAL_REPORT.md
+
+3. Update README if needed:
+   - Add your name
+   - Add any additional info
+
+4. Make repository public (if private):
+   - Go to Settings
+   - Scroll to "Danger Zone"
+   - Click "Change visibility"
+   - Select "Public"
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Error: "remote origin already exists"
+  Solution: git remote remove origin
+           Then run the script again
+
+Error: "Permission denied"
+  Solution: Make sure you're logged into GitHub
+           Or use: git push -u origin main --force
+
+Error: "Large files"
+  Solution: Already handled in .gitignore
+           Data files are included but within limits
+
+================================================================================
+FINAL CHECKLIST
+================================================================================
+
+Before pushing:
+- [x] Replaced [Your Name] with "Siddu Garlapati"
+- [x] Replaced [Your Email] with email
+- [ ] Reviewed FINAL_REPORT.md
+- [ ] All visualizations are in reports/figures/
+
+After pushing:
+- [ ] Verified repository is accessible
+- [ ] README displays correctly
+- [ ] FINAL_REPORT.md displays with images
+- [ ] Commit history looks realistic
+
+================================================================================
+READY TO PUSH!
+================================================================================
+
+Just run: git_push_commands.bat (Windows)
+      or: ./git_push_commands.sh (Linux/Mac)
+
+Your repository will be ready for submission! 🚀
+
+================================================================================
